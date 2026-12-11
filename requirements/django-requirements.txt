@@ -3,7 +3,7 @@ django==5.0.7
 
 bpython==0.24
 
-django-braces==1.15.0
+django-braces==1.17.0
 
 django-model-utils==4.5.1
 
